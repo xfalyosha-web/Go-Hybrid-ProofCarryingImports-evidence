@@ -2,7 +2,7 @@
 
 Public evidence repository for the Wildcard Track submission to
 [limitlessprojects/Go-Hybrid](https://github.com/limitlessprojects/Go-Hybrid)
-(issue link below). It exists to make the externally audited evidence
+(issue [#4875](https://github.com/limitlessprojects/Go-Hybrid/issues/4875)). It exists to make the externally audited evidence
 package directly downloadable, because the GitHub issue API/CLI cannot carry
 file attachments.
 
